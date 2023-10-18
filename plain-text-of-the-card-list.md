@@ -112,4 +112,7 @@ card name - flavor text
 111. The robes of their trade - No one would choose to look that foolish if it wasn't required.
 112. I am the law - So if I kill you who would stop me?
 113. The seat of power - Ohh, it's not a physical seat? Well there go my plans.
-114. 
+114. Don't drop that - What are the odds I drop it twice?
+115. We're not friends - At least, not at work
+116. Oh no, not sarcasm - How ever will we tell?
+117. So says the narrator - They lied unknowingly
