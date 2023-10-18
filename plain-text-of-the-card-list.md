@@ -117,4 +117,4 @@ card name - flavor text
 116. Oh no, not sarcasm - How ever will we tell?
 117. So says the narrator - They lied unknowingly
 118. This machine kills fascists - it has no true form, but one true purpose
-119. 
+119. Always be armed - I meant with a knife, but sure that works too.
