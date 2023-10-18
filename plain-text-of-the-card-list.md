@@ -116,3 +116,5 @@ card name - flavor text
 115. We're not friends - At least, not at work
 116. Oh no, not sarcasm - How ever will we tell?
 117. So says the narrator - They lied unknowingly
+118. This machine kills fascists - it has no true form, but one true purpose
+119. 
