@@ -3,30 +3,30 @@ card name - flavor text
 2. wound of the past - it cut deep and was filled with time
 3. Choice to undo the past - remove the scars of the past; whatever the cost
 4. Fate Set in Sand - What appears to be unchangeable wears slowly away
-5. Weapon of progress - wielded with the best intentions, always harms at least one person
+5. Weapon of progress - wielded with the best intentions, always harms someone
 6. The Sword Once Drawn - It cannot protect anyone once it escapes it's sheath
 7. The Shield Held Close - To turn away harm is to expect it first
 8. They, who stands at the precipice - To get to the start of an adventure is half the challenge
 9. Dethrone god and be home by lunch - It got out of hand, but you don't regret it
-10. Almost full journal - The story continues beyond the final page
+10. Overly full journal - The story continues beyond the final page
 11. Comfort Food - Warm and welcoming presence for a cold time
 12. Returning Home - The longer you're away the less it is
 13. Fantastic at first glance - You can't look again; it will lose its magic if you do
 14. Recorded in broken stone - the writing starts "let it be known forever more...", the rest is missing
 15. Thread to be pulled - You're not sure what it's attached to, but you're going to find out soon
-16. Seed scattered at your feet - You feel like a lot of the potential was just lost
+16. Seeds scattered at your feet - You feel like a lot of the potential was just lost
 17. Well Worn Tome - This either contains very useful knowledge or a very good joke
 18. Cunning Reflection - It doesn't reflect a lie, but the image can't be trusted either
 19. Technicolor Underwear - Vibrant for only the sake of the wearer
-20. Unreachable Horizon - You can reach the horizon if you're in a hole
+20. Unreachable Horizon - You can reach the horizon only if you're in a hole
 21. Shelf of Unopened Books - Did other people know better than to look within, or were they to proud to bother?
-22.  Probably Magic - It was too convenient and beneficial to be mere chance
+22. Probably Magic - It was too convenient and beneficial to be mere chance
 23. The Complex Maths of its Parts - You now know better than to try to understand the inner workings by disassembly
 24. Song to Soothe the Soul - The beauty was in the listener, the song asked it to come forth.
 25. Well Kept Secret - Very well manicured, hardly worth noticing at all
 26. To whom this burden falls - you should be concerned
 27. Problems from upon high - It all rolls downhill when the gods live atop.
-28. Pent-up Potent Poison - A single scratch can become deadly...for the attacker
+28. Pent-up Potent Poison - A single scratch can become deadly...this poison will leak forth
 29. Because it is - Let's just roll with it
 30. Several Questions - Your position in this conversation is buoyed by the questions you raise
 31. I Hope This Finds You - ...well
@@ -41,9 +41,9 @@ card name - flavor text
 40. Cast Hope into the Future - You've sewn a dangerous seed
 41. While the Room Burns - Now! We must fight Now!
 42. Tunnel Vision - Let the world fall away
-43. It's One More than Zero - It's not Nothing
+43. One More than Zero - It's not Nothing
 44. Stranger met on the trail - I hear they give boons or murder, either or
-45. A Curious Set of Skills -  It's either beyond your reckoning or to cover other's shortfalls
+45. A Curious Set of Skills -  It's either beyond your reckoning or to cover another's shortfalls
 46. Hands with many scars - Well worn from work
 47. High Speed Approach - More emotion means more speed
 48. Like a knife to the heart - You'll cut to the chase
@@ -51,7 +51,7 @@ card name - flavor text
 50. When words fail - But enough talk, Have at you!
 51. No one will notice - An aside to the audience is silent to all actors
 52. Out-of-Genre Experience - What else are anvils for?
-53. They have to be evil - Did you see their moustache?
+53. They have to be evil - Did you see their mustache?
 54. No Stated Cause for Concern - Do we take them at their word?
 55. A foul god brought low - Now you're close enough for me to punch
 56. It doesn't need to be graceful - But if we're prepared it can be
@@ -92,7 +92,24 @@ card name - flavor text
 91. Moment of Impact - I don't want to say it sounded like a wet bag of bones...but...
 92. Your ride awaits - This rushed collection of debris and shrapnel can look almost roadworthy.
 93. Stripped of your powers - You think yourself worthy of these gifts?
-94. The mirror's select reflection - The image it shows has a suspicus amount of shadows behind you.
+94. The mirror's select reflection - The image it shows has a suspicious amount of shadows behind you.
 95. She who yearns to be free - These chains may weigh down her form but her mind has escaped.
 96. They who needs not your strength - This jar just needs more elbow grease. Hrrrrraargh!
 97. Maiden of the evening storm - The air becomes clear and sharp as she approaches.
+98. Transform into a Lady - When the clock strikes 12 you can choose to remain.
+99. Grow into a Man - You need strength of character to seize your manhood.
+100. Luck has no sense of timing - This would have been more helpful earlier, thanks.
+101. Obviously cursed - These misfortunes seem oddly personal for coincidence
+102. All eyes on you - Time to monologue...since we have an audience.
+103. Unexpected response - Talking to yourself doesn't mean no one is listening.
+104. Capitulate or Die - There's probably other options too
+105. Uncatchable speed - But the breaks work, right?
+106. Full Speed Ahead - Who even needs a wheel? We're making progress.
+107. I've yet to be proven wrong - ...yet
+108. Bound in chains - I hope that was the only thing we needed chains that strong for
+109. Routine Maintenance - Is a death trap faulty if it still kills someone?
+110. Inescapable maze - I didn't say unsolvable, there's just no exit.
+111. The robes of their trade - No one would choose to look that foolish if it wasn't required.
+112. I am the law - So if I kill you who would stop me?
+113. The seat of power - Ohh, it's not a physical seat? Well there go my plans.
+114. 
